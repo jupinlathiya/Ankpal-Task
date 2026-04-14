@@ -1,0 +1,6 @@
+export enum SaleStatus {
+    PENDING = 'PENDING',
+    CONFIRMED = 'CONFIRMED',
+    COMPLETED = 'COMPLETED',
+    CANCELLED = 'CANCELLED',
+}
