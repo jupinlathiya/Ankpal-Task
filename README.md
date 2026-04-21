@@ -2,6 +2,8 @@
 
 A premium full-stack inventory management system designed for high-efficiency tracking of products, real-time stock levels, and categorized Sales/Purchase invoicing with role-based access control.
 
+## Video link : https://www.awesomescreenshot.com/video/51492430?key=c1a692fa7bf0371fc671d60a5b77a3ee 
+
 ## 🚀 Key Improvements & Features
 
 - **Sales & Purchase Modules**: Separated monolithic "Orders" into specialized Sales and Purchase modules with distinct invoicing and tracking.
@@ -81,4 +83,3 @@ psql -U postgres -d inventory_db -f seed.sql
 - `PUT /api/inventory/products/:id` - Dynamic product metadata updates
 
 ---
-*Created for Ankpal Advanced Agentic Coding Project.*
